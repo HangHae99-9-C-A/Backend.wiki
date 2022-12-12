@@ -1,4 +1,4 @@
-- ### 1. 
+
 ## 1. 도입 이유 & 문제상황
 ![image](https://user-images.githubusercontent.com/113455892/203907087-6d605b3a-e6ce-4637-b272-1f153f90fce1.png)
 ![image](https://user-images.githubusercontent.com/113455892/203907069-cdfb515e-223d-4555-b6d6-001d994c379c.png)
