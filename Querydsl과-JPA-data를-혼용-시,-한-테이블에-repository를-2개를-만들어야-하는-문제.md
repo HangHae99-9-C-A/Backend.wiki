@@ -6,8 +6,8 @@
 -3. 한 entity에 여러개의 repository가 매핑이 되어 있으면, query를 작성하는 사람의 경우에는 혼동이 오지 않지만, Service 단에서 구현해 놓은 코드를 가져다 쓰는 사람의 입장에선 혼동이 올 수 있음. 또한 자바의 객체지향의 관점에서도 설계적으로 부적절하다는 판단을 함.<br>
 
 ## 2. 해결 방안 및 의견 결정
-이 문제를 해결하기 위해, PostRepository를 JpaRepository이외에 PostRepositoryCustom이라는 인터페이스를 이중 상속 받게 한 뒤, 이를 PostRepositoryImpl이라는 구현 클래스를 만들어 해결 함.
-Java언어는 클래스의 경우 상속을 1개만 받을 수 있는 제한이 있지만, 인터페이스의 경우에는 여러 개의 상속이 가능하다는 점을 이용하여 해결하였음.
+이 문제를 해결하기 위해, PostRepository를 JpaRepository이외에 PostRepositoryCustom이라는 인터페이스를 이중 상속 받게 한 뒤, 이를 PostRepositoryImpl이라는 구현 클래스를 만들어 해결 함. <br>
+Java언어는 클래스의 경우 상속을 1개만 받을 수 있는 제한이 있지만, 인터페이스의 경우에는 여러 개의 상속이 가능하다는 점을 이용하여 해결하였음.<br>
 ![image](https://user-images.githubusercontent.com/113455892/206994637-b5b592a9-7b15-489e-bae7-6e00b32f86f3.png)
 
 ## 3. 결과 반영
